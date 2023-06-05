@@ -49,9 +49,16 @@ Pauses or resumes cloud generation
 
 ## `config`
 
+### `config open`
+
 Opens the configuration menu.
 
 ### `config reload`
 
 Reloads the configuration file from disk
+
+### `config gpuIncompatibleMessage <enable>`
+
+Controls the incompatible gpu message
+
 
