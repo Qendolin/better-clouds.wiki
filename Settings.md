@@ -66,6 +66,7 @@
 - [Enabled](#enabled)
 - [Opacity](#opacity)
 - [Opacity Factor](#opacty-factor)
+- [Opacity Exponent](#opacty-exponent)
 - [Fade Edge](#fade-edge)
 
 ### Color
@@ -154,6 +155,8 @@
 ### Night Brightness
 
 ### Opacity
+
+### Opacity Exponent
 
 ### Opacity Factor
 
