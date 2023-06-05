@@ -100,32 +100,32 @@
 
 ### General
 
-- irisSupport
-- cloudOverride
+- [Iris Support](#iris-support)
+- [Cloud Override](#cloud-override)
 
 ### Presets
 
-- selectedPreset
-- presetTitle
+- [Selected Preset](#selected-preset)
+- [Preset Title](#preset-title)
 
 ### Color
 
-- gamma
-- dayBrightness
-- nightBrightness
-- saturation
-- tint
+- [Gamma](#gamma)
+- [Day Brightness](#day-brightnes)
+- [Night Brightness](#night-brightness)
+- [Saturation](#saturation)
+- [Tint](#tint)
 
 ### Technical
 
-- sunPathAngle
-- sunriseStartTime
-- sunriseEndTime
-- sunsetStartTime
-- sunsetEndTime
-- upscaleResolutionFactor
-- useIrisFBO
-- writeDepth
+- [Sun Path Angle](#dun-path-angle)
+- [Sunrise Start Time](#sunrise-start-time)
+- [Sunrise End Time](#sunrise-end-time)
+- [Sunset Start Time](#sunset-start-time)
+- [Sunset End Time](#sunset-end-time)
+- [Upscale Resolution Factor](#upscale-resolution-factor)
+- [Use Iris FBO](#use-iris-fbo)
+- [Write Depth](#write-depth)
 
 ---
 
