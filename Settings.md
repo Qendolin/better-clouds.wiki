@@ -83,11 +83,16 @@
 
 ### Generation
 
--
+- [Spacing](#spacing)
+- [Chunk Size](#chunk-size)
+- [Distance](#distance)
+- [Sparsity](#dparsity)
+- [Fuzziness](#fuzziness)
+- [Shuffle](#shuffle)
 
 ### Technical
 
--
+- [Use Persistent Buffers](#use-persistent-buffers)
 
 ---
 
@@ -95,19 +100,32 @@
 
 ### General
 
--
+- irisSupport
+- cloudOverride
 
 ### Presets
 
--
+- selectedPreset
+- presetTitle
 
 ### Color
 
--
+- gamma
+- dayBrightness
+- nightBrightness
+- saturation
+- tint
 
 ### Technical
 
--
+- sunPathAngle
+- sunriseStartTime
+- sunriseEndTime
+- sunsetStartTime
+- sunsetEndTime
+- upscaleResolutionFactor
+- useIrisFBO
+- writeDepth
 
 ---
 
