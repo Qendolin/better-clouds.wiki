@@ -17,6 +17,8 @@ Enables profiling.
 
 Disables profiling.  
 
+---
+
 ## `frustum`
 
 Creates a frozen copy of your view frustum, which is used for cloud generation and frustum culling.
@@ -33,13 +35,23 @@ Releases the captured frustum and makes everything go back to normal.
 
 Draws the bounding boxes of the cloud chunks. 
 
+---
+
 ## `generator`
+
+Pauses or resumes cloud generation
 
 ### `generator pause`
 
 ### `generator resume`
 
+---
+
 ## `config`
 
+Opens the configuration menu.
+
 ### `config reload`
+
+Reloads the configuration file from disk
 
