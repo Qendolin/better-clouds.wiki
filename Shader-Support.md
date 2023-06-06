@@ -40,7 +40,7 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
 
  - Chocapic13 v6  
    Only Lite to Medium, not High or Extreme
- - Shrimple v0
+ - Shrimple v0  
    Only in the "Vanilla" profile
 
 # List of incompatible Shaders
