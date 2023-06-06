@@ -13,4 +13,4 @@ Better Clouds is compatible with
 - [Sodium Extra](https://modrinth.com/mod/sodium-extra)
 - [Mod Menu](https://modrinth.com/mod/modmenu)
 
-If you are a mod or shader pack developer and have found a compatability issue, please open an issue.
+If you are a mod or shader pack developer and have found a compatibility issue, please open an issue.
