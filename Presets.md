@@ -1,5 +1,7 @@
 # Creating a preset
 
+WIP
+
 # Default presets
 
 All default presets are defined in a JSON file at ´assets/betterclouds/betterclouds/shader_presets.json´
