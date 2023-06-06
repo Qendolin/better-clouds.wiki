@@ -6,7 +6,7 @@ All default presets are defined in a JSON file at ´assets/betterclouds/bettercl
 
 ## Requesting a preset for a shader pack
 
-If you'ld like to have a preset for a specific shader pack included in the mod, firstly check if it's not on the list of incompatible shader packs and then just open an issue.
+If you'ld like to have a preset for a specific shader pack included in the mod, firstly check if it's not on the [list of incompatible shader packs](https://github.com/Qendolin/better-clouds/wiki/Shader-Support) and then just open an issue.
 
 ## Adding or changing a preset with a resource pack
 
