@@ -168,7 +168,7 @@
 
 ### Saturation
 
-### Scale Falloff Min
+### Scale Falloff Minimum
 
 ### Shuffle
 
