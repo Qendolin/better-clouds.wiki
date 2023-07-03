@@ -215,7 +215,7 @@ Can improve some visual issues and z-fighting
 
 ### Shader Preset
 
-
+See [Presets](https://github.com/Qendolin/better-clouds/wiki/Presets)
 
 ### Size XZ
 
