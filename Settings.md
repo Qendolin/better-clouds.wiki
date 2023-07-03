@@ -134,43 +134,83 @@
 
 ### Chunk Size
 
+How many clouds are generated at once
+
 ### Cloud Override
+
+Render clouds regardless of the shader pack settings
 
 ### Color Variation Factor
 
+How much the color of individual cloud cubes changes dynamically
+
 ### Day Brightness
+
+The brightness during daytime
 
 ### Distance
 
+A factor of the regular view distance
+
 ### Enabled
+
+Enable/Disable Better Clouds
 
 ### Fade Edge
 
+How far along the view distance clouds start to fade out
+
 ### Fuzziness
+
+How well defined the outline of clouds are
 
 ### Gamma
 
+Affects the brightness and contrast
+Negative values represent 1/γ
+
 ### Iris Support
+
+Render clouds when shaders are active
 
 ### Night Brightness
 
+The brightness during nighttime
+
 ### Opacity
+
+The opacity of an individual cloud cube
 
 ### Opacity Exponent
 
+Affects how quickly the maximum opacity is reached
+
 ### Opacity Factor
+
+The final opacity is scaled by this factor
 
 ### Preset Title
 
+The title of the preset
+
 ### Random Placement
+
+Random offset to the individual cloud cubes
 
 ### Sampling Scale
 
+Affects the detail frequency
+
 ### Saturation
 
-### Scale Falloff Minimum
+Intensifies or reduces color vibrancy
+
+### Scale Falloff
+
+How big clouds appear at the edge of the view distance
 
 ### Shuffle
+
 
 ### Shader Preset
 
