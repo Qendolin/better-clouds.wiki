@@ -211,34 +211,62 @@ How big clouds appear at the edge of the view distance
 
 ### Shuffle
 
+Can improve some visual issues and z-fighting
 
 ### Shader Preset
 
+
+
 ### Size XZ
+
+The width of an individual cloud cube
 
 ### Size Y
 
+The height of an individual cloud cube
+
 ### Spacing
+
+Horizontal distance between individual cloud cubes
 
 ### Sparsity
 
+Removes this percentage of individual cloud cubes
+
 ### Sun Path Angle
+
+Tilt of the sun/moon rotation axis, for compatibility with shaders that support this option
 
 ### Sunrise End Time
 
+When the day brightness has full effect
+
 ### Sunrise Start Time
+
+When the day brightness begins to have an effect
 
 ### Sunset End Time
 
+When the night brightness has full effect
+
 ### Sunset Start Time
+
+When the night brightness begins to have an effect
 
 ### Tint
 
+Adjusts the color of the clouds
+
 ### Travel Speed
+
+How fast the clouds travel across the sky
 
 ### Upscale Resolution Factor
 
+The resolution that is used for upscaling, for compatibility with shaders that use TAAU (Upscaling)
+
 ### Use Persistent Buffers
+
 
 ### Use Iris FBO
 
