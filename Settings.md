@@ -267,13 +267,24 @@ The resolution that is used for upscaling, for compatibility with shaders that u
 
 ### Use Persistent Buffers
 
+Reduces memory allocation
 
 ### Use Iris FBO
 
+Don't turn this off unless you are experiencing crashes
+
 ### Wind Factor
+
+How much the size of individual cloud cubes changes dynamically
 
 ### Write Depth
 
+Required by certain shader effects
+
 ### Y-Offset
 
+Adjusts the y level of the clouds
+
 ### Y-Range
+
+Vertical distance between individual cloud cubes
