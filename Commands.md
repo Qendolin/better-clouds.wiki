@@ -45,6 +45,21 @@ Pauses or resumes cloud generation
 
 ### `generator resume`
 
+### `generator update`
+
+---
+
+## `animation`
+
+Pauses or resumes cloud animation
+
+### `animation pause`
+
+### `animation pause <tick>`
+
+### `animation resume`
+
+
 ---
 
 ## `config`
