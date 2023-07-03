@@ -263,9 +263,9 @@ Intensifies or reduces color vibrancy
 
 How big clouds appear at the edge of the view distance
 
-| 0% | 25% | 100% |
-|----|-----|-----|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_0-lg.webp) | ![25%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_100-lg.webp)
+| 0% | 100% |
+|----|------|
+| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_100-lg.webp)
 
 ### Shuffle
 
