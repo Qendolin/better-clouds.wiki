@@ -1,3 +1,2 @@
-Welcome to the better-clouds wiki!
+## Welcome to the Better Clouds wiki!
 
-This is work in progress.
