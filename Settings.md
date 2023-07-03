@@ -223,7 +223,7 @@ Affects how quickly the maximum opacity is reached
 
 The final opacity is scaled by this factor
 
-#### At Opacity 66%
+#### With Opacity 66%
 
 | 20% | 50% | 80% |
 |-----|-----|-----|
@@ -236,6 +236,12 @@ The title of the preset
 ### Random Placement
 
 Random offset to the individual cloud cubes
+
+#### With fuzziness 0%
+
+| 0% | 100% |
+|----|------|
+| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fuzziness_0-random_placement_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fizziness_0-lg.webp) |
 
 ### Sampling Scale
 
