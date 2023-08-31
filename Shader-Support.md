@@ -22,7 +22,6 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
  - Prismarine v4
  - RedHat v34
  - Rethinking Voxels v0
- - Shrimple v0
  - Sildur's Basic v2
  - Sildur's Enhanced Default v1
  - Soft Voxels Lite v1
