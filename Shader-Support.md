@@ -52,5 +52,4 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
  - Sildur's Vibrant v1
  - Voyager v2
  - YoFPS v1
-
-
+ - Bliss v2
