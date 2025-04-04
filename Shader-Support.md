@@ -2,6 +2,10 @@
 
 Better Clouds supports most Iris Shaders. Some shaders work better than other, some don't work at all.
 
+In general: **Just Try it and See**
+
+In many cases, if the shader has the option, you need to set the shader clouds to "Off" or "Vanilla". This is different for every shader!
+
 ## Can you add support for OptiFine?
 [No](https://github.com/sp614x/optifine/issues).
 
@@ -17,7 +21,11 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
  - DrDestens v1
  - Insanity v1
  - Kappa v5
- - Nostalgia v4
+ - MakeUp UltraFast v9
+ - Miniature Shader v2
+ - Nostalgia v4, v5
+ - Pastel Shaders v1
+ - Photon Shaders v1
  - Pixel Perfect v1
  - Prismarine v4
  - RedHat v34
@@ -39,17 +47,21 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
 
  - Chocapic13 v6  
    Only Lite to Medium, not High or Extreme
+ - Lux v1  
+   Only with "Border Fog" off
  - Shrimple v0  
    Only in the "Vanilla" profile
 
 # List of incompatible Shaders
 
  - Beyond Belief Legacy v1
+ - Bliss v2
+ - FastPBR v2
  - MakeUp UltraFast v8
+ - Noble Shaders v1
  - Oceano v3
  - ProjectLUMA v1
  - SEUS Renewed v1
  - Sildur's Vibrant v1
  - Voyager v2
  - YoFPS v1
- - Bliss v2
