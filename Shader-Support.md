@@ -4,7 +4,10 @@ Better Clouds supports most Iris Shaders. Some shaders work better than other, s
 
 In general: **Just Try it and See**
 
-In many cases, if the shader has the option, you need to set the shader clouds to "Off" or "Vanilla". This is different for every shader!
+> [!IMPORTANT]
+> In many cases, if the shader has the option, you need to set the shader clouds to "Off" or "Vanilla". This is different for every shader!
+
+Some shaders also have an option called "TAA Upscaling" or "TAAU". If this setting is enabled, the "Upscale Resolution" in the Better Clouds settings has to be set to the same value!
 
 ## Can you add support for OptiFine?
 [No](https://github.com/sp614x/optifine/issues).
