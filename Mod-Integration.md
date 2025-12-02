@@ -1,8 +1,6 @@
 ## Use in modpacks
 
-You are free to use Better Clouds in your modpacks if
- - The mod is downloaded from the [offical modrinth page](https://modrinth.com/mod/better-clouds) and the jar is not "embedded" into the pack.
- - **OR** You don't publish the modpack on the internet
+You are free to use Better Clouds in your modpacks.
 
 ## Compatible Mods
 
