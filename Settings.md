@@ -146,7 +146,7 @@ How much the color of individual cloud cubes changes dynamically
 
 | 0% | 100% |
 |----|------|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_color_variation_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) |
+| ![0%](assets/config_screenshots/config_color_variation_0-lg.webp) | ![100%](assets/config_screenshots/config_default-lg.webp) |
 
 ### Day Brightness
 
@@ -166,7 +166,7 @@ How far along the view distance clouds start to fade out
 
 | 10% | 50% |
 |----|------|
-| ![10%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fade_edge_10-lg.webp) | ![50%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fade_edge_50-lg.webp) |
+| ![10%](assets/config_screenshots/config_fade_edge_10-lg.webp) | ![50%](assets/config_screenshots/config_fade_edge_50-lg.webp) |
 
 ### Fuzziness
 
@@ -174,7 +174,7 @@ How well defined the outline of clouds are
 
 | 0% | 70% | 100% |
 |----|-----|------|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fizziness_0-lg.webp) | ![70%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fizziness_70-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp)
+| ![0%](assets/config_screenshots/config_fizziness_0-lg.webp) | ![70%](assets/config_screenshots/config_fizziness_70-lg.webp) | ![100%](assets/config_screenshots/config_default-lg.webp)
 
 ### Gamma
 
@@ -195,7 +195,7 @@ The opacity of an individual cloud cube
 
 | 5% | 33% | 66% |
 |----|-----|-----|
-| ![5%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_5-lg.webp) | ![33%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_33-lg.webp) | ![66%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-lg.webp)
+| ![5%](assets/config_screenshots/config_opacity_5-lg.webp) | ![33%](assets/config_screenshots/config_opacity_33-lg.webp) | ![66%](assets/config_screenshots/config_opacity_66-lg.webp)
 
 ### Opacity Exponent
 
@@ -205,19 +205,19 @@ Affects how quickly the maximum opacity is reached
 
 | 5% | 33% | 66% |
 |----|-----|-----|
-| ![5%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_5-exponent_0.5-lg.webp) | ![33%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_33-exponent_0.5-lg.webp) | ![66%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-exponent_0.5-lg.webp)
+| ![5%](assets/config_screenshots/config_opacity_5-exponent_0.5-lg.webp) | ![33%](assets/config_screenshots/config_opacity_33-exponent_0.5-lg.webp) | ![66%](assets/config_screenshots/config_opacity_66-exponent_0.5-lg.webp)
 
 #### Exponent 1.0
 
 | 5% | 33% | 66% |
 |----|-----|-----|
-| ![5%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_5-exponent_1-lg.webp) | ![33%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_33-exponent_1-lg.webp) | ![66%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-exponent_1-lg.webp)
+| ![5%](assets/config_screenshots/config_opacity_5-exponent_1-lg.webp) | ![33%](assets/config_screenshots/config_opacity_33-exponent_1-lg.webp) | ![66%](assets/config_screenshots/config_opacity_66-exponent_1-lg.webp)
 
 #### Exponent 2.0
 
 | 5% | 33% | 66% |
 |----|-----|-----|
-| ![5%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_5-exponent_2-lg.webp) | ![33%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_33-exponent_2-lg.webp) | ![66%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-exponent_2-lg.webp)
+| ![5%](assets/config_screenshots/config_opacity_5-exponent_2-lg.webp) | ![33%](assets/config_screenshots/config_opacity_33-exponent_2-lg.webp) | ![66%](assets/config_screenshots/config_opacity_66-exponent_2-lg.webp)
 
 ### Opacity Factor
 
@@ -227,7 +227,7 @@ The final opacity is scaled by this factor
 
 | 20% | 50% | 80% |
 |-----|-----|-----|
-| ![20%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-factor_20-lg.webp) | ![50%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-factor_50-lg.webp) | ![80%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_opacity_66-factor_80-lg.webp)
+| ![20%](assets/config_screenshots/config_opacity_66-factor_20-lg.webp) | ![50%](assets/config_screenshots/config_opacity_66-factor_50-lg.webp) | ![80%](assets/config_screenshots/config_opacity_66-factor_80-lg.webp)
 
 ### Preset Title
 
@@ -241,7 +241,7 @@ Random offset to the individual cloud cubes
 
 | 0% | 100% |
 |----|------|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fuzziness_0-random_placement_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_fizziness_0-lg.webp) |
+| ![0%](assets/config_screenshots/config_fuzziness_0-random_placement_0-lg.webp) | ![100%](assets/config_screenshots/config_fizziness_0-lg.webp) |
 
 ### Sampling Scale
 
@@ -249,7 +249,7 @@ Affects the detail frequency
 
 | 25% | 50% | 100% | 200% | 400% |
 |-----|-----|------|------|------|
-| ![25%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sampling_scale_0.25-lg.webp) | ![50%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sampling_scale_0.5-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![200%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sampling_scale_2-lg.webp) | ![400%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sampling_scale_4-lg.webp)
+| ![25%](assets/config_screenshots/config_sampling_scale_0.25-lg.webp) | ![50%](assets/config_screenshots/config_sampling_scale_0.5-lg.webp) | ![100%](assets/config_screenshots/config_default-lg.webp) | ![200%](assets/config_screenshots/config_sampling_scale_2-lg.webp) | ![400%](assets/config_screenshots/config_sampling_scale_4-lg.webp)
 
 ### Saturation
 
@@ -257,7 +257,7 @@ Intensifies or reduces color vibrancy
 
 | 0% | 100% | 200% |
 |----|-----|-----|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_saturation_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_saturation_100-lg.webp) | ![200%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_saturation_200-lg.webp)
+| ![0%](assets/config_screenshots/config_saturation_0-lg.webp) | ![100%](assets/config_screenshots/config_saturation_100-lg.webp) | ![200%](assets/config_screenshots/config_saturation_200-lg.webp)
 
 ### Scale Falloff
 
@@ -265,7 +265,7 @@ How big clouds appear at the edge of the view distance
 
 | 0% | 100% |
 |----|------|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_scale_falloff_100-lg.webp)
+| ![0%](assets/config_screenshots/config_scale_falloff_0-lg.webp) | ![100%](assets/config_screenshots/config_scale_falloff_100-lg.webp)
 
 ### Shuffle
 
@@ -281,7 +281,7 @@ The width of an individual cloud cube
 
 | 16 | 24 | 32 | 64 |
 |----|----|----|----|
-| ![16](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![24](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_size_xz_24-lg.webp) | ![32](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_size_xz_32-lg.webp) | ![64](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_size_xz_64-lg.webp)
+| ![16](assets/config_screenshots/config_default-lg.webp) | ![24](assets/config_screenshots/config_size_xz_24-lg.webp) | ![32](assets/config_screenshots/config_size_xz_32-lg.webp) | ![64](assets/config_screenshots/config_size_xz_64-lg.webp)
 
 ### Size Y
 
@@ -289,7 +289,7 @@ The height of an individual cloud cube
 
 | 8 | 16 | 32 |
 |---|----|----|
-| ![8](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![16](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_size_y_16-lg.webp) | ![32](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_size_y_32-lg.webp) |
+| ![8](assets/config_screenshots/config_default-lg.webp) | ![16](assets/config_screenshots/config_size_y_16-lg.webp) | ![32](assets/config_screenshots/config_size_y_32-lg.webp) |
 
 ### Spacing
 
@@ -297,7 +297,7 @@ Horizontal distance between individual cloud cubes
 
 | 2 | 8 | 16 |
 |--|----|----|
-| ![2](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_spacing_2-lg.webp) | ![8](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_spacing_8-lg.webp) | ![16](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_spacing_16-lg.webp) |
+| ![2](assets/config_screenshots/config_spacing_2-lg.webp) | ![8](assets/config_screenshots/config_spacing_8-lg.webp) | ![16](assets/config_screenshots/config_spacing_16-lg.webp) |
 
 ### Sparsity
 
@@ -305,7 +305,7 @@ Removes this percentage of individual cloud cubes
 
 | 0% | 50% | 80% |
 |----|-----|-----|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![50%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sparsity_50-lg.webp) | ![80%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_sparsity_80-lg.webp) |
+| ![0%](assets/config_screenshots/config_default-lg.webp) | ![50%](assets/config_screenshots/config_sparsity_50-lg.webp) | ![80%](assets/config_screenshots/config_sparsity_80-lg.webp) |
 
 ### Sun Path Angle
 
@@ -333,7 +333,7 @@ Adjusts the color of the clouds
 
 | #ffa0a0 | #a0ffa0 | #a0a0ff |
 |----|-----|-----|
-| ![ffa0a0](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_tint_ffa0a0-lg.webp) | ![a0ffa0](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_tint_a0ffa0-lg.webp) | ![a0a0ff](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_tint_a0a0ff-lg.webp) |
+| ![ffa0a0](assets/config_screenshots/config_tint_ffa0a0-lg.webp) | ![a0ffa0](assets/config_screenshots/config_tint_a0ffa0-lg.webp) | ![a0a0ff](assets/config_screenshots/config_tint_a0a0ff-lg.webp) |
 
 ### Travel Speed
 
@@ -357,7 +357,7 @@ How much the size of individual cloud cubes changes dynamically
 
 | 0% | 100% |
 |----|------|
-| ![0%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_wind_factor_0-lg.webp) | ![100%](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) |
+| ![0%](assets/config_screenshots/config_wind_factor_0-lg.webp) | ![100%](assets/config_screenshots/config_default-lg.webp) |
 
 ### Write Depth
 
@@ -369,7 +369,7 @@ Adjusts the y level of the clouds
 
 | -64 | 0 | 64 |
 |-----|---|----|
-| ![-64](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_y_offset_-64-lg.webp) | ![0](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![64](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_y_offset_64-lg.webp) |
+| ![-64](assets/config_screenshots/config_y_offset_-64-lg.webp) | ![0](assets/config_screenshots/config_default-lg.webp) | ![64](assets/config_screenshots/config_y_offset_64-lg.webp) |
 
 ### Y-Range
 
@@ -377,4 +377,4 @@ Vertical distance between individual cloud cubes
 
 | 0 | 64 | 128 |
 |---|----|-----|
-| ![0](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_y_range_0-lg.webp) | ![64](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_default-lg.webp) | ![128](https://raw.githubusercontent.com/Qendolin/better-clouds/1.20/assets/config_screenshots/config_y_range_128-lg.webp) |
+| ![0](assets/config_screenshots/config_y_range_0-lg.webp) | ![64](assets/config_screenshots/config_default-lg.webp) | ![128](assets/config_screenshots/config_y_range_128-lg.webp) |
